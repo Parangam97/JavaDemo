@@ -1,9 +1,7 @@
 import java.util.Scanner;
 
 public class ArmstrongNumbers {
-
-    static int armstrong(int N)
-    {
+    static int armstrong(int N) {
         int r,num=N;
         int p=countdigits(N);
         double sum=0;
@@ -18,6 +16,16 @@ public class ArmstrongNumbers {
         else
             return 0;
     } //end of armstrong
+
+    static int countdigits(int x) {
+        int count=0;
+        while(x!=0)
+        {
+            x/=10;
+            count++;
+        }
+        return count;
+    } //end of countdigits
 
     public static void main(String[] args) {
         // TODO Auto-generated method stub
@@ -34,15 +42,4 @@ public class ArmstrongNumbers {
         }
     } //end of main
 
-
-    static int countdigits(int x)
-    {
-        int count=0;
-        while(x!=0)
-        {
-            x/=10;
-            count++;
-        }
-        return count;
-    } //end of countdigits
 }
