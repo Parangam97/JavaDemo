@@ -1,2 +1,5 @@
 #IntelliJ IDEA files
-.idea
+.idea/
+out/
+.DS_Store
+JavaDemo.iml
